@@ -625,6 +625,7 @@ class ServiceData {
         ServiceSubOption(name: 'Princess Package – Kids (Hair Cut + Pedicure + Oil Massage)',  durationMin: 60,  price: 1500),
         ServiceSubOption(name: 'Teenage Package – Wax + Face Cleansing + Pedi & Mani',        durationMin: 60,  price: 1500),
         ServiceSubOption(name: 'Employee Package – Hair Spa + Cut + Facial + Wax + Threading',durationMin: 150, price: 4500),
+        ServiceSubOption(name: 'Student Package – Under Arm Wax + Fruit Facial + Hair Spa + Hand Massage with Pack', durationMin: 120, price: 2000),
       ],
     ),
   ];
